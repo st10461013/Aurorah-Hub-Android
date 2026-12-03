@@ -1,11 +1,10 @@
 # Aurorah Hub - Android app
 
-Native Android (Kotlin + Jetpack Compose) companion app for **Aurorah Kuils River CAN**, built for the
-XISD6329 / WIL 3A Task 2 submission. It implements the mobile side of the "Aurorah Digital Hub" designed in Task 1
+Native Android (Kotlin + Jetpack Compose) companion app for **Aurorah Kuils River CAN**. It implements the mobile side of the "Aurorah Digital Hub" designed in Task 1
 (website repo: https://github.com/GarrenTopG/gdn-wesbite).
 
-> Video demonstration: **ADD UNLISTED YOUTUBE LINK HERE**
-> Group repository: **ADD LINK HERE**
+
+> Group repository: **github.com/GarrenTopG/gdn-wesbite**
 
 ## Purpose
 Aurorah currently coordinates volunteers, food-parcel requests and donations through Facebook posts, Google Forms and
@@ -78,8 +77,6 @@ In-app: Settings > Help and user guide (FAQ). Full manual: [USER_GUIDE.md](USER_
 ## Website update
 `website-update/app-download-section.html` adds a "Get the app" section to the Task 1 website.
 
-## Screenshots
-See `docs/screenshots/` (embed them here: `![Home](docs/screenshots/03-home.png)`).
 
 ## References
 * Google (2025) *Firebase Authentication on Android*. https://firebase.google.com/docs/auth/android/start
@@ -90,7 +87,7 @@ See `docs/screenshots/` (embed them here: `![Home](docs/screenshots/03-home.png)
 * Parliament of South Africa (2013) *Protection of Personal Information Act 4 of 2013*.
 
 ## Known limitations
-* Donations are recorded as pledges; no payment gateway yet (see release notes).
+* Donations are recorded as pledges; no payment gateway yet .
 * Match suggestions are advisory; an admin still confirms matches.
 
-See [RELEASE_NOTES.md](RELEASE_NOTES.md) and [AI_USAGE.md](AI_USAGE.md).
+See [RELEASE_NOTES.md](RELEASE_NOTES.md).
